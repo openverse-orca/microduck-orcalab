@@ -1,0 +1,48 @@
+{
+    "version": "4.0",
+    "level": {
+        "name": "simplemovement_conveybelt",
+        "path": "levels/e071469a36d3c8aa/conveybelt/simplemovement_conveybelt/simplemovement_conveybelt.spawnable",
+        "package_reference": {
+            "name": "SimpleMovement_Conveybelt",
+            "tech_name": "simplemovement_conveybelt",
+            "author": "Orca",
+            "project_name": "conveybelt"
+        }
+    },
+    "viewport_camera_transform": {
+        "position": [
+            21.616716384887695,
+            -2.470059394836426,
+            1.0740783214569092
+        ],
+        "rotation": [
+            0.8592525612679317,
+            -0.1894542849111403,
+            -0.10231283923634737,
+            0.4640303791894502
+        ]
+    },
+    "actors": [
+        {
+            "name": "Group",
+            "path": "/Group",
+            "type": "GroupActor",
+            "transform": {
+                "position": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "rotation": [
+                    1.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "scale": 1.0
+            }
+        }
+    ],
+    "package_references": []
+}

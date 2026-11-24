@@ -48,7 +48,7 @@ CMD_SIZE = 13
 ACTION_SCALE = 1.0
 TIMESTEP = 0.005          # 物理步长 s
 DECIMATION = 4            # 每控制步物理子步数 → 控制频率 50 Hz
-ROOT_POS = (0.0, 0.0, 0.12)
+ROOT_POS = (18, -1, 0.12)
 GYRO_SENSOR = "imu_ang_vel"
 
 
